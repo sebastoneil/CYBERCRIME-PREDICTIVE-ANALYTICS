@@ -1,0 +1,9 @@
+atm_id,atm_name,city,latitude,longitude,risk_zone
+ATM001,Park Street ATM,Kolkata,22.5535,88.352,medium
+ATM002,Howrah Station ATM,Howrah,22.583,88.3426,high
+ATM003,Jadavpur ATM,Kolkata,22.4992,88.3715,low
+ATM004,Salt Lake Sector V ATM,Kolkata,22.5697,88.4331,medium
+ATM005,Sealdah ATM,Kolkata,22.5675,88.3697,high
+ATM006,Serampore ATM,Hooghly,22.752,88.342,low
+ATM007,Ruby Crossing ATM,Kolkata,22.512,88.4,medium
+ATM008,Durgapur City Centre ATM,Durgapur,23.5204,87.3119,low
