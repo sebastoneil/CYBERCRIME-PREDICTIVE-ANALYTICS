@@ -1,0 +1,41 @@
+complaint_id,customer_id,atm_id,complaint_date,complaint_type,description,status
+CMP0001,CUST002,ATM001,2026-01-08,account_takeover,Customer reported account takeover.,under_review
+CMP0002,CUST003,ATM002,2026-01-15,unauthorized_withdrawal,Customer reported unauthorized withdrawal.,resolved
+CMP0003,CUST004,ATM003,2026-01-22,cash_not_dispensed,Customer reported cash not dispensed.,open
+CMP0004,CUST005,ATM004,2026-01-29,phishing_call,Customer reported phishing call.,under_review
+CMP0005,CUST006,ATM005,2026-02-05,card_skimming,Customer reported card skimming.,resolved
+CMP0006,CUST007,ATM006,2026-02-12,account_takeover,Customer reported account takeover.,open
+CMP0007,CUST008,ATM007,2026-02-19,unauthorized_withdrawal,Customer reported unauthorized withdrawal.,under_review
+CMP0008,CUST009,ATM008,2026-02-26,cash_not_dispensed,Customer reported cash not dispensed.,resolved
+CMP0009,CUST010,ATM001,2026-03-05,phishing_call,Customer reported phishing call.,open
+CMP0010,CUST011,ATM002,2026-03-12,card_skimming,Customer reported card skimming.,under_review
+CMP0011,CUST012,ATM003,2026-03-19,account_takeover,Customer reported account takeover.,resolved
+CMP0012,CUST013,ATM004,2026-03-26,unauthorized_withdrawal,Customer reported unauthorized withdrawal.,open
+CMP0013,CUST014,ATM005,2026-04-02,cash_not_dispensed,Customer reported cash not dispensed.,under_review
+CMP0014,CUST015,ATM006,2026-04-09,phishing_call,Customer reported phishing call.,resolved
+CMP0015,CUST016,ATM007,2026-04-16,card_skimming,Customer reported card skimming.,open
+CMP0016,CUST017,ATM008,2026-04-23,account_takeover,Customer reported account takeover.,under_review
+CMP0017,CUST018,ATM001,2026-04-30,unauthorized_withdrawal,Customer reported unauthorized withdrawal.,resolved
+CMP0018,CUST019,ATM002,2026-05-07,cash_not_dispensed,Customer reported cash not dispensed.,open
+CMP0019,CUST020,ATM003,2026-05-14,phishing_call,Customer reported phishing call.,under_review
+CMP0020,CUST021,ATM004,2026-05-21,card_skimming,Customer reported card skimming.,resolved
+CMP0021,CUST022,ATM005,2026-05-28,account_takeover,Customer reported account takeover.,open
+CMP0022,CUST023,ATM006,2026-06-04,unauthorized_withdrawal,Customer reported unauthorized withdrawal.,under_review
+CMP0023,CUST024,ATM007,2026-06-11,cash_not_dispensed,Customer reported cash not dispensed.,resolved
+CMP0024,CUST025,ATM008,2026-06-18,phishing_call,Customer reported phishing call.,open
+CMP0025,CUST001,ATM001,2026-06-25,card_skimming,Customer reported card skimming.,under_review
+CMP0026,CUST002,ATM002,2026-07-02,account_takeover,Customer reported account takeover.,resolved
+CMP0027,CUST003,ATM003,2026-07-09,unauthorized_withdrawal,Customer reported unauthorized withdrawal.,open
+CMP0028,CUST004,ATM004,2026-07-16,cash_not_dispensed,Customer reported cash not dispensed.,under_review
+CMP0029,CUST005,ATM005,2026-07-23,phishing_call,Customer reported phishing call.,resolved
+CMP0030,CUST006,ATM006,2026-07-30,card_skimming,Customer reported card skimming.,open
+CMP0031,CUST007,ATM007,2026-08-06,account_takeover,Customer reported account takeover.,under_review
+CMP0032,CUST008,ATM008,2026-08-13,unauthorized_withdrawal,Customer reported unauthorized withdrawal.,resolved
+CMP0033,CUST009,ATM001,2026-08-20,cash_not_dispensed,Customer reported cash not dispensed.,open
+CMP0034,CUST010,ATM002,2026-08-27,phishing_call,Customer reported phishing call.,under_review
+CMP0035,CUST011,ATM003,2026-09-03,card_skimming,Customer reported card skimming.,resolved
+CMP0036,CUST012,ATM004,2026-09-10,account_takeover,Customer reported account takeover.,open
+CMP0037,CUST013,ATM005,2026-09-17,unauthorized_withdrawal,Customer reported unauthorized withdrawal.,under_review
+CMP0038,CUST014,ATM006,2026-09-24,cash_not_dispensed,Customer reported cash not dispensed.,resolved
+CMP0039,CUST015,ATM007,2026-10-01,phishing_call,Customer reported phishing call.,open
+CMP0040,CUST016,ATM008,2026-10-08,card_skimming,Customer reported card skimming.,under_review
